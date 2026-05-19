@@ -1,0 +1,11 @@
+2026-05-18 20:48:28,826 - INFO - Cliente MinIO creado para endpoint: http://minio:9000
+2026-05-18 20:48:46,748 - ERROR - Error al subir el archivo 'data/whales_2026-05-18.csv': Could not connect to the endpoint URL: "http://minio:9000/whale-alert"
+2026-05-18 20:56:01,432 - INFO - Cliente MinIO creado para endpoint: http://localhost:9000
+2026-05-18 20:56:01,499 - INFO - Bucket 'whale-alert' creado exitosamente.
+2026-05-18 20:56:01,499 - ERROR - No se encontró el archivo 'data/whales_2026-05-18.csv': [Errno 2] No such file or directory: 'data/whales_2026-05-18.csv'
+obteniendo informacion de https://whale-alert.io/whales.html
+Datos extraidos: 4 filas
+Datos guardados en 2026-05-18.csv
+2026-05-18 21:04:06,178 - INFO - Cliente MinIO creado para endpoint: http://localhost:9000
+2026-05-18 21:04:06,242 - INFO - Bucket 'whale-alert' ya existe.
+2026-05-18 21:04:06,283 - INFO - Archivo 'data/whales_2026-05-18.csv' subido correctamente al bucket 'whale-alert'.
